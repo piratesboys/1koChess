@@ -3,7 +3,7 @@ b=chess.Board()
 while 1:
  c=input().split()
  if not c:continue
- if c[0]=="uci":print("id name 1kochess\nuciok")
+ if c[0]=="uci":print("id name 1kochess\uciok")
  elif c[0]=="isready":print("readyok")
  elif c[0]=="ucinewgame":b=chess.Board()
  elif c[0]=="position":
